@@ -75,6 +75,11 @@ export default class EnvironmentCanada implements MeteoalarmIntegration {
 				type: MeteoalarmEventType.Dust,
 			},
 			{
+			    en: 'Cold',
+			    fr: 'Froid',
+			    type: MeteoalarmEventType.LowTemperature,
+			},
+			{
 				en: 'Extreme Cold',
 				fr: 'Froid Extrême',
 				type: MeteoalarmEventType.LowTemperature,
